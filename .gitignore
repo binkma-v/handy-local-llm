@@ -1,0 +1,8 @@
+# model weights are downloaded by install.sh (too big for git)
+*.gguf
+*.gguf.part
+# local backups and scratch
+*.bak-*
+*.server.log
+__pycache__/
+.DS_Store

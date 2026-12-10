@@ -1,0 +1,320 @@
+{
+ "name": "ollama_hp-mtp",
+ "kind": "ollama",
+ "model": "hp-mtp",
+ "prompt": "handy-prompt.txt",
+ "speech_s": 3.0,
+ "rss_loaded_mb": 34,
+ "rows": [
+  {
+   "id": "R1",
+   "output": "让我验证一下这里面的变量。最好是网上搜索一下，是否有真实的配置，或者是运行的结果反馈。",
+   "latency_s": 1.297,
+   "completion_tokens": 22,
+   "thinking": false
+  },
+  {
+   "id": "R2",
+   "output": "看一下我本地 NIW 的 APP 的制作是否已接近完成。",
+   "latency_s": 1.139,
+   "completion_tokens": 16,
+   "thinking": false
+  },
+  {
+   "id": "R3",
+   "output": "评价一下，作为个人辅助申请工具，它是否能上架应用商店？",
+   "latency_s": 1.138,
+   "completion_tokens": 16,
+   "thinking": false
+  },
+  {
+   "id": "R4",
+   "output": "我看一下我的 Mac Mini 上能否配置 OmiPi。",
+   "latency_s": 1.107,
+   "completion_tokens": 14,
+   "thinking": false
+  },
+  {
+   "id": "R5",
+   "output": "路由 serving 转发。",
+   "latency_s": 0.985,
+   "completion_tokens": 6,
+   "thinking": false
+  },
+  {
+   "id": "C1",
+   "output": "嗯那个我们明天下午三点开个会，不对，四点，讨论一下 GPU cluster 的配置，然后把 slides 发给 advisor。",
+   "latency_s": 1.32,
+   "completion_tokens": 27,
+   "thinking": false
+  },
+  {
+   "id": "C2",
+   "output": "这个 paper 的 deadline 是 10 月 31 日，我们要在那之前把实验跑完。",
+   "latency_s": 1.297,
+   "completion_tokens": 27,
+   "thinking": false
+  },
+  {
+   "id": "C3",
+   "output": "Handy 的后厨功能我试了 2 次，整体来说比之前稳定。",
+   "latency_s": 1.24,
+   "completion_tokens": 21,
+   "thinking": false
+  },
+  {
+   "id": "C4",
+   "output": "我用 chat gbt 写了一个 prompt，效果还不错。",
+   "latency_s": 1.122,
+   "completion_tokens": 13,
+   "thinking": false
+  },
+  {
+   "id": "C5",
+   "output": "帮我把下面这段话翻译成英文：我们下周三提交论文。",
+   "latency_s": 1.126,
+   "completion_tokens": 14,
+   "thinking": false
+  },
+  {
+   "id": "C6",
+   "output": "你回答的时候简洁一点，不要列太多表格。",
+   "latency_s": 1.099,
+   "completion_tokens": 12,
+   "thinking": false
+  },
+  {
+   "id": "C7",
+   "output": "你能告诉我今天天气怎么样？",
+   "latency_s": 1.041,
+   "completion_tokens": 7,
+   "thinking": false
+  },
+  {
+   "id": "C8",
+   "output": "我已经把 CUDA 版本升级到 12.4 了，明天再跑一次 benchmark。",
+   "latency_s": 1.263,
+   "completion_tokens": 21,
+   "thinking": false
+  },
+  {
+   "id": "C9",
+   "output": "我觉得 P99 的 latency 太高了，大概有 200 毫秒，我们需要把 batch size 调小一点。",
+   "latency_s": 1.422,
+   "completion_tokens": 30,
+   "thinking": false
+  },
+  {
+   "id": "C10",
+   "output": "So I think we should move the meeting to Friday afternoon.",
+   "latency_s": 1.148,
+   "completion_tokens": 13,
+   "thinking": false
+  },
+  {
+   "id": "C11",
+   "output": "我今天主要做了三件事：\n1. 把 NIW 的推荐信又改了一遍，主要是把 impact 的部分写得更具体一点。\n2. 跟导师讨论了一下 MLSys 的投稿，他觉得 evaluation 部分还需要再补两个 baseline。\n3. 把 Handy 的后处理配置了一下，现在还在测试不同的模型。",
+   "latency_s": 2.202,
+   "completion_tokens": 73,
+   "thinking": false
+  },
+  {
+   "id": "C12",
+   "output": "第一句删了吧，这段 introduction 写得太啰嗦了。",
+   "latency_s": 1.1,
+   "completion_tokens": 15,
+   "thinking": false
+  },
+  {
+   "id": "L1",
+   "output": "部署分 3 步：\n1. 把镜像 build 好\n2. 推到 registry 上\n3. 在集群上滚动更新一下。",
+   "latency_s": 1.5,
+   "completion_tokens": 36,
+   "thinking": false
+  },
+  {
+   "id": "L2",
+   "output": "明天要做的事情有 3 件：\n1. 给导师发邮件\n2. 改一下那个 rebuttal\n3. 订去 SC 的机票",
+   "latency_s": 1.443,
+   "completion_tokens": 36,
+   "thinking": false
+  },
+  {
+   "id": "L3",
+   "output": "我们需要修复这个 bug，并且把文档更新一下。",
+   "latency_s": 1.074,
+   "completion_tokens": 12,
+   "thinking": false
+  },
+  {
+   "id": "L4",
+   "output": "我先去吃饭，然后回来再跟你对一下代码。",
+   "latency_s": 1.105,
+   "completion_tokens": 13,
+   "thinking": false
+  },
+  {
+   "id": "L5",
+   "output": "这是我第一次用这个软件，感觉还挺好用的。",
+   "latency_s": 1.056,
+   "completion_tokens": 11,
+   "thinking": false
+  },
+  {
+   "id": "L6",
+   "output": "Um, so there are two issues:\n1. The login page is slow.\n2. The export button doesn't work on Safari.",
+   "latency_s": 1.373,
+   "completion_tokens": 30,
+   "thinking": false
+  },
+  {
+   "id": "L7",
+   "output": "我买了牛奶、鸡蛋、面包和咖啡。",
+   "latency_s": 1.02,
+   "completion_tokens": 11,
+   "thinking": false
+  },
+  {
+   "id": "L8",
+   "output": "这个方案有两个问题：\n1. 成本太高\n2. 维护起来比较麻烦\n你看看怎么改。",
+   "latency_s": 1.258,
+   "completion_tokens": 25,
+   "thinking": false
+  },
+  {
+   "id": "L9",
+   "output": "评审意见主要是三点：\n1. 实验不够充分\n2. related work 缺了几篇\n3. 写作需要再打磨",
+   "latency_s": 1.404,
+   "completion_tokens": 30,
+   "thinking": false
+  },
+  {
+   "id": "L10",
+   "output": "首先，感谢大家今天来参加这个会。",
+   "latency_s": 0.988,
+   "completion_tokens": 10,
+   "thinking": false
+  },
+  {
+   "id": "N1",
+   "output": "这个模型大概有 70 亿参数，跑一次要 3 分钟左右。",
+   "latency_s": 1.19,
+   "completion_tokens": 20,
+   "thinking": false
+  },
+  {
+   "id": "N2",
+   "output": "我们下午 2:30 在三楼的会议室见。",
+   "latency_s": 1.043,
+   "completion_tokens": 14,
+   "thinking": false
+  },
+  {
+   "id": "N3",
+   "output": "准确率提升了 15.3%。",
+   "latency_s": 0.984,
+   "completion_tokens": 10,
+   "thinking": false
+  },
+  {
+   "id": "N4",
+   "output": "这个月花了 1200 块。",
+   "latency_s": 1.014,
+   "completion_tokens": 12,
+   "thinking": false
+  },
+  {
+   "id": "N5",
+   "output": "我一会儿跟你说一下，我们一起去看看。",
+   "latency_s": 0.978,
+   "completion_tokens": 11,
+   "thinking": false
+  },
+  {
+   "id": "N6",
+   "output": "他是第一个提出这个方法的人。",
+   "latency_s": 0.922,
+   "completion_tokens": 7,
+   "thinking": false
+  },
+  {
+   "id": "N7",
+   "output": "We need about 20 GPUs for 3 days.",
+   "latency_s": 1.01,
+   "completion_tokens": 13,
+   "thinking": false
+  },
+  {
+   "id": "N8",
+   "output": "把 Python 升级到 3.12，然后 batch size 设成 32。",
+   "latency_s": 1.215,
+   "completion_tokens": 21,
+   "thinking": false
+  },
+  {
+   "id": "LONG1",
+   "output": "嗯那个我想跟你同步一下这周的进展，就是我们之前说的那个推理服务的优化，现在基本上做完了，呃主要是把 batch 调度改了一下，以前是固定的 batch size，现在改成根据请求的长度动态调整，然后测下来的话 p99 的延迟从大概 300 毫秒降到了一百八十毫秒左右，吞吐也提升了差不多 20%，不过还有一个问题就是就是在高并发的时候显存会有点紧张，偶尔会出现 OOM，所以我想下周再看一下 KV cache 的管理，看看能不能把那个 paged attention 用起来，你觉得这个方向可以吗？如果可以的话我周三之前给你一个初步的方案。",
+   "latency_s": 3.222,
+   "completion_tokens": 133,
+   "thinking": false
+  },
+  {
+   "id": "LONG2",
+   "output": "So I wanted to give you a quick update on the paper: we finished all the main experiments last week and the results look pretty good. The speedup is about 1.8x on average compared to the baseline, but the reviewers might ask about the overhead so I think we should add a small ablation study, maybe two or three configurations, and also update the related work section because there are a couple of new papers from this year that are very relevant. Let me know if you have time to meet on Thursday, sorry, Friday afternoon to go over the draft.",
+   "latency_s": 2.811,
+   "completion_tokens": 117,
+   "thinking": false
+  },
+  {
+   "id": "LONG3",
+   "output": "我今天下午跟导师开了个会，主要聊了一下论文的事情。他觉得 introduction 写得还是有点散，motivation 不够清楚。他建议我先用一个具体的例子引出问题，再讲我们的方法为什么能解决，另外 evaluation 部分要再补一个大规模的实验，大概要用到 64 张卡，我们现在只有 32 张，所以可能要去申请一下 TPU 的额度。总之这周的任务就是先把 introduction 重写一遍，然后把实验的配置准备好。",
+   "latency_s": 2.569,
+   "completion_tokens": 102,
+   "thinking": false
+  },
+  {
+   "id": "LONG4",
+   "output": "关于房子的事情我跟房东聊过了，他说可以续租，但是房租要涨 5%，就是从 2800 涨到 2940，合同是一年。我觉得涨得不算太多，不过我还想问一下能不能把厨房的水龙头修一下，因为一直在漏水，还有就是那个暖气，冬天的时候不太热。如果他能把这两个问题解决的话我就签了，你觉得呢？",
+   "latency_s": 2.299,
+   "completion_tokens": 82,
+   "thinking": false
+  },
+  {
+   "id": "LONG5",
+   "output": "我想写一个脚本，功能是这样的：每天早上八点自动去检查 GitHub 上那几个 repo 有没有新的 issue，如果有的话就把标题和链接发到我的邮箱里；另外，如果 issue 里面提到了 bug 这个词的话就标记成高优先级。还要有一个日志，记录每次运行的时间和结果。你帮我想一下用 Python 怎么写比较好。",
+   "latency_s": 2.207,
+   "completion_tokens": 73,
+   "thinking": false
+  },
+  {
+   "id": "LONG6",
+   "output": "Okay, so the main issue with the current design is that the cache is shared across all workers, which means that when one worker evicts an entry, the other workers have to reload it, and that causes a lot of unnecessary traffic. So I think we should partition the cache by worker or maybe by tenant; I'm not sure yet. And we can probably get something like a 30% reduction in memory traffic, but we need to run some experiments first to confirm that.",
+   "latency_s": 2.685,
+   "completion_tokens": 99,
+   "thinking": false
+  }
+ ],
+ "rss_peak_mb": 34,
+ "warm_short_median_s": 1.105,
+ "warm_all_median_s": 1.148,
+ "long_s": {
+  "C11": 2.202,
+  "LONG1": 3.222,
+  "LONG2": 2.811,
+  "LONG3": 2.569,
+  "LONG4": 2.299,
+  "LONG5": 2.207,
+  "LONG6": 2.685
+ },
+ "rss_unloaded_mb": 34,
+ "cold_no_warmup_s": [
+  2.17,
+  2.18,
+  2.17
+ ],
+ "cold_with_warmup_s": [
+  1.05,
+  1.09,
+  1.05
+ ]
+}

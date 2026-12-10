@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>local.handy-postprocess.llama-server</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>__LLAMA_SERVER__</string>
+    <string>-m</string><string>__REPO__/qwen35-4b-mtp-q4km/Qwen3.5-4B-MTP-Q4_K_M.gguf</string>
+    <string>--host</string><string>127.0.0.1</string>
+    <string>--port</string><string>8080</string>
+    <string>--alias</string><string>qwen3.5-4b</string>
+    <string>-ngl</string><string>99</string>
+    <string>-c</string><string>4096</string>
+    <string>--temp</string><string>0</string>
+    <string>--reasoning</string><string>off</string>
+    <string>-n</string><string>512</string>
+    <string>--parallel</string><string>1</string>
+    <string>--sleep-idle-seconds</string><string>300</string>
+    <string>-b</string><string>64</string>
+    <string>-ub</string><string>64</string>
+    <string>--spec-type</string><string>draft-mtp</string>
+    <string>--spec-draft-n-max</string><string>6</string>
+    <string>--no-webui</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>__HOME__/Library/Logs/llama-server-handy.log</string>
+  <key>StandardErrorPath</key><string>__HOME__/Library/Logs/llama-server-handy.log</string>
+</dict>
+</plist>

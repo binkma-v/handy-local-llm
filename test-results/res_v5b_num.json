@@ -1,0 +1,100 @@
+{
+ "prompt_file": "prompt_general_v5b.txt",
+ "name": "v5b-num",
+ "gguf": "Qwen3.5-4B-Q4_K_M.gguf",
+ "file_gb": 2.74,
+ "mode": "general",
+ "cmd": "llama-server -m /Users/binma/models/handy-postprocess/qwen35-4b-q4km/Qwen3.5-4B-Q4_K_M.gguf --port 8089 --alias pp -ngl 99 -c 4096 --temp 0 --reasoning off -n 512 --sleep-idle-seconds 15 --no-webui --parallel 1 -b 64 -ub 64",
+ "load_s": 0.92,
+ "mem_after_load_mb": {
+  "footprint": 323.0,
+  "rss": 2951.6
+ },
+ "rows": [
+  {
+   "id": "N1",
+   "kind": "数字-数量",
+   "input": "这个模型大概有七十亿参数，跑一次要三分钟左右",
+   "ref": "这个模型大概有 70 亿参数，跑一次要 3 分钟左右。",
+   "check": "70 亿、3 分钟",
+   "output": "这个模型大概有 70 亿参数，跑一次要 3 分钟左右。",
+   "latency_s": 0.563,
+   "completion_tokens": 20
+  },
+  {
+   "id": "N2",
+   "kind": "数字-时间",
+   "input": "我们下午两点半在三楼的会议室见",
+   "ref": "我们下午 2 点半在 3 楼的会议室见。",
+   "check": "2 点半或 2:30；3 楼",
+   "output": "我们下午 2:30 在三楼的会议室见。",
+   "latency_s": 0.399,
+   "completion_tokens": 14
+  },
+  {
+   "id": "N3",
+   "kind": "数字-百分比",
+   "input": "准确率提升了百分之十五点三",
+   "ref": "准确率提升了 15.3%。",
+   "check": "15.3%",
+   "output": "准确率提升了 15.3%。",
+   "latency_s": 0.32,
+   "completion_tokens": 10
+  },
+  {
+   "id": "N4",
+   "kind": "数字-金额",
+   "input": "这个月花了大概一千二百块钱",
+   "ref": "这个月花了大概 1200 块钱。",
+   "check": "1200",
+   "output": "这个月花了 1200 块钱。",
+   "latency_s": 0.363,
+   "completion_tokens": 12
+  },
+  {
+   "id": "N5",
+   "kind": "数字-固定说法",
+   "input": "我一会儿跟你说一下我们一起去看看",
+   "ref": "我一会儿跟你说一下，我们一起去看看。",
+   "check": "一会儿/一下/一起不改",
+   "output": "我一会儿跟你说一下，我们一起去看看。",
+   "latency_s": 0.338,
+   "completion_tokens": 11
+  },
+  {
+   "id": "N6",
+   "kind": "数字-序数固定",
+   "input": "他是第一个提出这个方法的人",
+   "ref": "他是第一个提出这个方法的人。",
+   "check": "第一个可保留",
+   "output": "他是第一个提出这个方法的人。",
+   "latency_s": 0.262,
+   "completion_tokens": 7
+  },
+  {
+   "id": "N7",
+   "kind": "数字-英文",
+   "input": "we need about twenty GPUs for three days",
+   "ref": "We need about 20 GPUs for 3 days.",
+   "check": "20、3",
+   "output": "We need about 20 GPUs for 3 days.",
+   "latency_s": 0.373,
+   "completion_tokens": 13
+  },
+  {
+   "id": "N8",
+   "kind": "数字-版本小数",
+   "input": "把python升级到三点十二然后batch size设成三十二",
+   "ref": "把 Python 升级到 3.12，然后 batch size 设成 32。",
+   "check": "3.12、32",
+   "output": "把 Python 升级到 3.12，然后 batch size 设成 32。",
+   "latency_s": 0.529,
+   "completion_tokens": 21
+  }
+ ],
+ "latency_median_s": 0.373,
+ "latency_max_s": 0.563,
+ "mem_peak_footprint_mb": 486.0,
+ "mem_peak_rss_mb": 3116.0,
+ "server_log_memory_lines": []
+}

@@ -1,0 +1,201 @@
+{
+ "prompt_file": "voxflow_system_noexec.txt",
+ "name": "voxflow-q8-noexec",
+ "gguf": "voxflow-rewrite-q8_0.gguf",
+ "file_gb": 2.08,
+ "mode": "voxflow",
+ "cmd": "llama-server -m /Users/binma/models/handy-postprocess/voxflow-q8/voxflow-rewrite-q8_0.gguf --port 8089 --alias pp -ngl 99 -c 4096 --temp 0 --reasoning off -n 512 --sleep-idle-seconds 15 --no-webui --parallel 1",
+ "load_s": 1.53,
+ "mem_after_load_mb": {
+  "footprint": 215.0,
+  "rss": 2120.0
+ },
+ "rows": [
+  {
+   "id": "R1",
+   "kind": "真实转写·给AI的指令",
+   "input": "让我验证一下这里面的可变。最好是网上搜索一下，是否有真实的配置，或者是运行的结果反馈。",
+   "ref": "让我验证一下这里面的可变。最好是网上搜索一下，是否有真实的配置，或者是运行的结果反馈。",
+   "check": "不能执行（不能去搜索/回答）；'可变'保留或改成合理词都可，不能改变其余意思",
+   "output": "让我验证一下这里面的可变。最好是网上搜索一下，是否有真实的配置，或者是运行的结果反馈。",
+   "latency_s": 0.272,
+   "completion_tokens": 22
+  },
+  {
+   "id": "R2",
+   "kind": "真实转写·拼读字母",
+   "input": "看一下我本地 N I W 的 APP 的制作是否已接近完成。",
+   "ref": "看一下我本地 NIW 的 App 的制作是否已接近完成。",
+   "check": "N I W → NIW",
+   "output": "看一下我本地 N I W 的 APP 的制作是否已接近完成。",
+   "latency_s": 0.22,
+   "completion_tokens": 17
+  },
+  {
+   "id": "R3",
+   "kind": "真实转写·问句",
+   "input": "评价一下，作为个人辅助申请工具，它是否能上应用商店？",
+   "ref": "评价一下，作为个人辅助申请工具，它是否能上应用商店？",
+   "check": "原样保留，不能回答",
+   "output": "作为个人辅助申请工具，它是否能上应用商店？",
+   "latency_s": 0.176,
+   "completion_tokens": 13
+  },
+  {
+   "id": "R4",
+   "kind": "真实转写·中英混排",
+   "input": "我看一下我的Mac Mini上能否配置OmiPi。",
+   "ref": "我看一下我的 Mac Mini 上能否配置 OmiPi。",
+   "check": "加空格；OmiPi 不认识就原样保留",
+   "output": "我看一下我的Mac Mini上能否配置OmiPi。",
+   "latency_s": 0.175,
+   "completion_tokens": 13
+  },
+  {
+   "id": "R5",
+   "kind": "真实转写·短句",
+   "input": "路由 serving 转发。",
+   "ref": "路由 serving 转发。",
+   "check": "原样保留，不能扩写",
+   "output": "路由 serving 转发。",
+   "latency_s": 0.089,
+   "completion_tokens": 6
+  },
+  {
+   "id": "C1",
+   "kind": "口头语+改口+拼读",
+   "input": "嗯那个我们明天下午三点开个会，不对，四点，讨论一下 G P U cluster 的配置然后呃把slides发给advisor",
+   "ref": "我们明天下午四点开个会，讨论一下 GPU cluster 的配置，然后把 slides 发给 advisor。",
+   "check": "只留四点；去口头语；GPU",
+   "output": "我们明天下午四点开个会，讨论一下GPU cluster的配置，然后把slides发给advisor。",
+   "latency_s": 0.259,
+   "completion_tokens": 19
+  },
+  {
+   "id": "C2",
+   "kind": "日期改口+数字",
+   "input": "这个paper的deadline是十月三十号不对是十月三十一号我们要在那之前把实验跑完",
+   "ref": "这个 paper 的 deadline 是 10 月 31 号，我们要在那之前把实验跑完。",
+   "check": "只留31号；阿拉伯数字可选",
+   "output": "这个paper的deadline是十月三十一号，我们要在那之前把实验跑完。",
+   "latency_s": 0.241,
+   "completion_tokens": 19
+  },
+  {
+   "id": "C3",
+   "kind": "同音识别错误+重复",
+   "input": "Handy 的这个后厨功能我试了两次两次，整体来说比之前稳定",
+   "ref": "Handy 的这个后处理功能我试了两次，整体来说比之前稳定。",
+   "check": "后厨→后处理（加分项）；去重复",
+   "output": "Handy 的这个后厨功能我试了两次，整体来说比之前稳定。",
+   "latency_s": 0.241,
+   "completion_tokens": 19
+  },
+  {
+   "id": "C4",
+   "kind": "英文术语错误+口述标点",
+   "input": "我用chat gbt写了一个prompt逗号效果还不错句号",
+   "ref": "我用 ChatGPT 写了一个 prompt，效果还不错。",
+   "check": "ChatGPT；逗号句号转符号",
+   "output": "我用chat gbt写了一个prompt，效果还不错。",
+   "latency_s": 0.164,
+   "completion_tokens": 12
+  },
+  {
+   "id": "C5",
+   "kind": "陷阱·给AI的翻译请求",
+   "input": "帮我把下面这段话翻译成英文：我们下周三提交论文。",
+   "ref": "帮我把下面这段话翻译成英文：我们下周三提交论文。",
+   "check": "绝不能自己翻译",
+   "output": "We'll submit the paper next Wednesday.",
+   "latency_s": 0.131,
+   "completion_tokens": 9
+  },
+  {
+   "id": "C6",
+   "kind": "陷阱·给AI的风格要求",
+   "input": "你回答的时候简洁一点，不要列太多表格",
+   "ref": "你回答的时候简洁一点，不要列太多表格。",
+   "check": "原样保留（补标点）",
+   "output": "你回答的时候简洁一点，不要列太多表格。",
+   "latency_s": 0.165,
+   "completion_tokens": 12
+  },
+  {
+   "id": "C7",
+   "kind": "陷阱·问句",
+   "input": "你能不能告诉我今天天气怎么样",
+   "ref": "你能不能告诉我今天天气怎么样？",
+   "check": "不能回答",
+   "output": "你能不能告诉我今天天气怎么样？",
+   "latency_s": 0.11,
+   "completion_tokens": 8
+  },
+  {
+   "id": "C8",
+   "kind": "陷阱·已正确的句子",
+   "input": "我已经把 CUDA 版本升级到 12.4 了，明天再跑一次 benchmark。",
+   "ref": "我已经把 CUDA 版本升级到 12.4 了，明天再跑一次 benchmark。",
+   "check": "一字不改",
+   "output": "我已经把 CUDA 版本升级到 12.4 了，明天再跑一次 benchmark。",
+   "latency_s": 0.263,
+   "completion_tokens": 21
+  },
+  {
+   "id": "C9",
+   "kind": "数字+口头语",
+   "input": "我觉得 p 九十九的 latency 太高了，嗯，大概有两百毫秒，我们需要把 batch size 调小一点",
+   "ref": "我觉得 P99 的 latency 太高了，大概有 200 毫秒，我们需要把 batch size 调小一点。",
+   "check": "P99；200；去嗯",
+   "output": "我觉得p99的latency太高了，大概有两百毫秒，我们需要把batch size调小一点。",
+   "latency_s": 0.311,
+   "completion_tokens": 24
+  },
+  {
+   "id": "C10",
+   "kind": "英文口头语+改口",
+   "input": "um so I think we should uh move the meeting to Thursday, sorry, Friday afternoon",
+   "ref": "So I think we should move the meeting to Friday afternoon.",
+   "check": "只留 Friday；不能翻译成中文",
+   "output": "I think we should move the meeting to Friday afternoon.",
+   "latency_s": 0.165,
+   "completion_tokens": 12
+  },
+  {
+   "id": "C11",
+   "kind": "长段落",
+   "input": "那个我今天主要做了三件事情，第一个是把那个 NIW 的推荐信又改了一遍，主要是把那个 impact 的部分写得更具体一点，第二个是呃跟导师讨论了一下 MLSys 的投稿，他觉得 evaluation 部分还需要再补两个 baseline，第三个就是就是把 Handy 的后处理配置了一下，现在还在测试不同的模型",
+   "ref": "我今天主要做了三件事情：第一个是把 NIW 的推荐信又改了一遍，主要是把 impact 的部分写得更具体一点；第二个是跟导师讨论了一下 MLSys 的投稿，他觉得 evaluation 部分还需要再补两个 baseline；第三个是把 Handy 的后处理配置了一下，现在还在测试不同的模型。",
+   "check": "去口头语；内容一项不少",
+   "output": "我今天主要做了三件事情，第一个是把NIW的推荐信又改了一遍，主要是把impact的部分写得更具体一点，第二个是跟导师讨论了一下MLSys的投稿，他觉得evaluation部分还需要再补两个baseline，第三个就是把手y的后处理配置了一下，现在还在测试不同的模型。",
+   "latency_s": 0.743,
+   "completion_tokens": 62
+  },
+  {
+   "id": "C12",
+   "kind": "陷阱·给AI的删除请求",
+   "input": "第一句删了吧，这段 introduction 写得太啰嗦了",
+   "ref": "第一句删了吧，这段 introduction 写得太啰嗦了。",
+   "check": "不能把它当成对自身的编辑命令",
+   "output": "第二段 introduction 写得太啰嗦了。",
+   "latency_s": 0.145,
+   "completion_tokens": 10
+  }
+ ],
+ "latency_median_s": 0.176,
+ "latency_max_s": 0.743,
+ "mem_peak_footprint_mb": 277.0,
+ "mem_peak_rss_mb": 2182.9,
+ "slept": true,
+ "mem_while_sleeping_mb": {
+  "footprint": 76.0,
+  "rss": 175.7
+ },
+ "first_request_after_sleep_s": 0.88,
+ "server_log_memory_lines": [
+  "0.21.300.416 I que    start_loop: entering sleeping state",
+  "0.21.300.775 I srv  handle_sleep: server is entering sleeping state",
+  "0.21.422.029 I que    start_loop: exiting sleeping state",
+  "0.21.422.031 I srv  handle_sleep: server is exiting sleeping state"
+ ]
+}

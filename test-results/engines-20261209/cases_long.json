@@ -1,0 +1,44 @@
+[
+ {
+  "id": "LONG1",
+  "kind": "长段落",
+  "input": "嗯那个我想跟你同步一下这周的进展，就是我们之前说的那个推理服务的优化，现在基本上做完了，呃主要是把 batch 调度改了一下，以前是固定的 batch size，现在改成根据请求的长度动态调整，然后测下来的话 p99 的延迟从大概三百毫秒降到了一百八十毫秒左右，吞吐也提升了差不多百分之二十，不过还有一个问题就是就是在高并发的时候显存会有点紧张，偶尔会出现 OOM，所以我想下周再看一下 KV cache 的管理，看看能不能把那个 paged attention 用起来，你觉得这个方向可以吗，如果可以的话我周三之前给你一个初步的方案",
+  "ref": "",
+  "check": "去口头语；数字；内容不少"
+ },
+ {
+  "id": "LONG2",
+  "kind": "长段落",
+  "input": "so um I wanted to give you a quick update on the paper, uh we finished all the main experiments last week and the results look pretty good, the speedup is about one point eight x on average compared to the baseline, but uh the reviewers might ask about the overhead so I think we should add a small ablation study, maybe two or three configurations, and also um update the related work section because there are a couple of new papers from this year that are very relevant, let me know if you have time to meet on Thursday, sorry, Friday afternoon to go over the draft",
+  "ref": "",
+  "check": "英文去口头语；改口；数字"
+ },
+ {
+  "id": "LONG3",
+  "kind": "长段落",
+  "input": "呃我今天下午跟导师开了个会，嗯，主要聊了一下论文的事情，他觉得 introduction 写得还是有点散，就是那个 motivation 不够清楚，然后他建议我先用一个具体的例子引出问题，再讲我们的方法为什么能解决，另外 evaluation 部分要再补一个大规模的实验，大概要用到六十四张卡，我们现在只有三十二张，所以可能要去申请一下 TPU 的额度，嗯总之这周的任务就是先把 introduction 重写一遍，然后把实验的配置准备好",
+  "ref": "",
+  "check": "删口头语；数字；不删内容"
+ },
+ {
+  "id": "LONG4",
+  "kind": "长段落",
+  "input": "那个关于那个房子的事情我跟房东聊过了，他说可以续租，但是房租要涨百分之五，就是从两千八涨到两千九百四，然后合同是一年，嗯我觉得涨得不算太多，不过我还想问一下能不能就是把那个厨房的水龙头修一下，因为一直在漏水，还有就是那个暖气，冬天的时候不太热，如果他能把这两个问题解决的话我就签了，你觉得呢",
+  "ref": "",
+  "check": "删口头语；数字；问题不回答"
+ },
+ {
+  "id": "LONG5",
+  "kind": "长段落",
+  "input": "嗯就是我想写一个脚本，那个功能是这样的，每天早上八点自动去检查一下 GitHub 上那几个 repo 有没有新的 issue，如果有的话就把标题和链接发到我的邮箱里，然后呃如果 issue 里面提到了 bug 这个词的话就标记成高优先级，嗯另外就是要有一个日志，记录每次运行的时间和结果，你帮我想一下用 Python 怎么写比较好",
+  "ref": "",
+  "check": "删口头语；不执行请求"
+ },
+ {
+  "id": "LONG6",
+  "kind": "长段落",
+  "input": "okay so um the main issue with the current design is that uh the cache is shared across all the workers, which means that when one worker evicts an entry, the other workers have to reload it, and that causes a lot of unnecessary traffic, so I think we should um partition the cache by worker, or maybe by tenant, I'm not sure yet, and uh we can probably get something like a thirty percent reduction in memory traffic, but we need to run some experiments first to confirm that",
+  "ref": "",
+  "check": "英文删口头语；数字"
+ }
+]

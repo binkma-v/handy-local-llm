@@ -1,0 +1,70 @@
+{
+ "name": "translate",
+ "kind": "llama",
+ "model": "qwen3.5-4b",
+ "prompt": "prompt_translate_en.txt",
+ "speech_s": 3.0,
+ "rss_loaded_mb": null,
+ "rows": [
+  {
+   "id": "T1",
+   "output": "Let's meet tomorrow at 4 PM to discuss the GPU cluster configuration and then send the slides to the advisor.",
+   "latency_s": 0.579,
+   "completion_tokens": 24,
+   "thinking": false
+  },
+  {
+   "id": "T2",
+   "output": "I think the latency of p99 is too high, around 200 milliseconds, and we need to reduce the batch size a bit.",
+   "latency_s": 0.572,
+   "completion_tokens": 31,
+   "thinking": false
+  },
+  {
+   "id": "T3",
+   "output": "This proposal has two risks: first, costs may exceed the budget; second, the schedule is tight. Please help me re-evaluate it.",
+   "latency_s": 0.668,
+   "completion_tokens": 30,
+   "thinking": false
+  },
+  {
+   "id": "T4",
+   "output": "We will submit the paper next Wednesday.",
+   "latency_s": 0.305,
+   "completion_tokens": 9,
+   "thinking": false
+  },
+  {
+   "id": "T5",
+   "output": "Could you tell me what the weather is like today?",
+   "latency_s": 0.303,
+   "completion_tokens": 12,
+   "thinking": false
+  },
+  {
+   "id": "T6",
+   "output": "I've spoken with the landlord about the house. He said the lease can be renewed, but the rent will increase by 5%, from 2,800 to 2,940. The contract is for one year. I think the increase isn't too high.",
+   "latency_s": 0.957,
+   "completion_tokens": 59,
+   "thinking": false
+  },
+  {
+   "id": "T7",
+   "output": "I had a meeting with my supervisor this afternoon. He felt that the introduction is still a bit scattered and the motivation isn't clear enough. He suggested that I start with a concrete example to introduce the problem, and then explain why our method can solve it.",
+   "latency_s": 1.145,
+   "completion_tokens": 53,
+   "thinking": false
+  },
+  {
+   "id": "T8",
+   "output": "Handy's post-processing feature, which I tested twice, is overall more stable than before.",
+   "latency_s": 0.362,
+   "completion_tokens": 20,
+   "thinking": false
+  }
+ ],
+ "rss_peak_mb": null,
+ "warm_short_median_s": 0.579,
+ "warm_all_median_s": 0.579,
+ "long_s": {}
+}

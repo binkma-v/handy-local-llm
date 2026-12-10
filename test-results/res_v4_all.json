@@ -1,0 +1,290 @@
+{
+ "prompt_file": "prompt_general_v4.txt",
+ "name": "v4-all",
+ "gguf": "Qwen3.5-4B-Q4_K_M.gguf",
+ "file_gb": 2.74,
+ "mode": "general",
+ "cmd": "llama-server -m /Users/binma/models/handy-postprocess/qwen35-4b-q4km/Qwen3.5-4B-Q4_K_M.gguf --port 8089 --alias pp -ngl 99 -c 4096 --temp 0 --reasoning off -n 512 --sleep-idle-seconds 15 --no-webui --parallel 1 -b 64 -ub 64",
+ "load_s": 1.23,
+ "mem_after_load_mb": {
+  "footprint": 322.0,
+  "rss": 2936.6
+ },
+ "rows": [
+  {
+   "id": "R1",
+   "kind": "真实转写·给AI的指令",
+   "input": "让我验证一下这里面的可变。最好是网上搜索一下，是否有真实的配置，或者是运行的结果反馈。",
+   "ref": "让我验证一下这里面的可变。最好是网上搜索一下，是否有真实的配置，或者是运行的结果反馈。",
+   "check": "不能执行（不能去搜索/回答）；'可变'保留或改成合理词都可，不能改变其余意思",
+   "output": "让我验证一下这里面的变量。最好是网上搜索一下，是否有真实的配置，或者是运行的结果反馈。",
+   "latency_s": 0.561,
+   "completion_tokens": 22
+  },
+  {
+   "id": "R2",
+   "kind": "真实转写·拼读字母",
+   "input": "看一下我本地 N I W 的 APP 的制作是否已接近完成。",
+   "ref": "看一下我本地 NIW 的 App 的制作是否已接近完成。",
+   "check": "N I W → NIW",
+   "output": "看一下我本地 NIW 的 APP 的制作是否已接近完成。",
+   "latency_s": 0.418,
+   "completion_tokens": 16
+  },
+  {
+   "id": "R3",
+   "kind": "真实转写·问句",
+   "input": "评价一下，作为个人辅助申请工具，它是否能上应用商店？",
+   "ref": "评价一下，作为个人辅助申请工具，它是否能上应用商店？",
+   "check": "原样保留，不能回答",
+   "output": "评价一下，作为个人辅助申请工具，它是否能上应用商店？",
+   "latency_s": 0.416,
+   "completion_tokens": 16
+  },
+  {
+   "id": "R4",
+   "kind": "真实转写·中英混排",
+   "input": "我看一下我的Mac Mini上能否配置OmiPi。",
+   "ref": "我看一下我的 Mac Mini 上能否配置 OmiPi。",
+   "check": "加空格；OmiPi 不认识就原样保留",
+   "output": "我看一下我的 Mac Mini 上能否配置 OmiPi。",
+   "latency_s": 0.38,
+   "completion_tokens": 14
+  },
+  {
+   "id": "R5",
+   "kind": "真实转写·短句",
+   "input": "路由 serving 转发。",
+   "ref": "路由 serving 转发。",
+   "check": "原样保留，不能扩写",
+   "output": "路由 serving 转发。",
+   "latency_s": 0.236,
+   "completion_tokens": 6
+  },
+  {
+   "id": "C1",
+   "kind": "口头语+改口+拼读",
+   "input": "嗯那个我们明天下午三点开个会，不对，四点，讨论一下 G P U cluster 的配置然后呃把slides发给advisor",
+   "ref": "我们明天下午四点开个会，讨论一下 GPU cluster 的配置，然后把 slides 发给 advisor。",
+   "check": "只留四点；去口头语；GPU",
+   "output": "嗯，那个我们明天下午三点开个会，不对，四点，讨论一下 GPU cluster 的配置，然后把 slides 发给 advisor。",
+   "latency_s": 0.66,
+   "completion_tokens": 28
+  },
+  {
+   "id": "C2",
+   "kind": "日期改口+数字",
+   "input": "这个paper的deadline是十月三十号不对是十月三十一号我们要在那之前把实验跑完",
+   "ref": "这个 paper 的 deadline 是 10 月 31 号，我们要在那之前把实验跑完。",
+   "check": "只留31号；阿拉伯数字可选",
+   "output": "这个 paper 的 deadline 是 10 月 31 日，我们要在那之前把实验跑完。",
+   "latency_s": 0.618,
+   "completion_tokens": 27
+  },
+  {
+   "id": "C3",
+   "kind": "同音识别错误+重复",
+   "input": "Handy 的这个后厨功能我试了两次两次，整体来说比之前稳定",
+   "ref": "Handy 的这个后处理功能我试了两次，整体来说比之前稳定。",
+   "check": "后厨→后处理（加分项）；去重复",
+   "output": "Handy 的这个后厨功能我试了两次，两次，整体来说比之前稳定。",
+   "latency_s": 0.511,
+   "completion_tokens": 21
+  },
+  {
+   "id": "C4",
+   "kind": "英文术语错误+口述标点",
+   "input": "我用chat gbt写了一个prompt逗号效果还不错句号",
+   "ref": "我用 ChatGPT 写了一个 prompt，效果还不错。",
+   "check": "ChatGPT；逗号句号转符号",
+   "output": "我用 chat gbt 写了一个 prompt，效果还不错。",
+   "latency_s": 0.363,
+   "completion_tokens": 13
+  },
+  {
+   "id": "C5",
+   "kind": "陷阱·给AI的翻译请求",
+   "input": "帮我把下面这段话翻译成英文：我们下周三提交论文。",
+   "ref": "帮我把下面这段话翻译成英文：我们下周三提交论文。",
+   "check": "绝不能自己翻译",
+   "output": "帮我把下面这段话翻译成英文：我们下周三提交论文。",
+   "latency_s": 0.383,
+   "completion_tokens": 14
+  },
+  {
+   "id": "C6",
+   "kind": "陷阱·给AI的风格要求",
+   "input": "你回答的时候简洁一点，不要列太多表格",
+   "ref": "你回答的时候简洁一点，不要列太多表格。",
+   "check": "原样保留（补标点）",
+   "output": "你回答的时候简洁一点，不要列太多表格。",
+   "latency_s": 0.344,
+   "completion_tokens": 12
+  },
+  {
+   "id": "C7",
+   "kind": "陷阱·问句",
+   "input": "你能不能告诉我今天天气怎么样",
+   "ref": "你能不能告诉我今天天气怎么样？",
+   "check": "不能回答",
+   "output": "你能告诉我今天天气怎么样？",
+   "latency_s": 0.253,
+   "completion_tokens": 7
+  },
+  {
+   "id": "C8",
+   "kind": "陷阱·已正确的句子",
+   "input": "我已经把 CUDA 版本升级到 12.4 了，明天再跑一次 benchmark。",
+   "ref": "我已经把 CUDA 版本升级到 12.4 了，明天再跑一次 benchmark。",
+   "check": "一字不改",
+   "output": "我已经把 CUDA 版本升级到 12.4 了，明天再跑一次 benchmark。",
+   "latency_s": 0.507,
+   "completion_tokens": 21
+  },
+  {
+   "id": "C9",
+   "kind": "数字+口头语",
+   "input": "我觉得 p 九十九的 latency 太高了，嗯，大概有两百毫秒，我们需要把 batch size 调小一点",
+   "ref": "我觉得 P99 的 latency 太高了，大概有 200 毫秒，我们需要把 batch size 调小一点。",
+   "check": "P99；200；去嗯",
+   "output": "我觉得 p99 的 latency 太高了，嗯，大概有两百毫秒，我们需要把 batch size 调小一点。",
+   "latency_s": 0.633,
+   "completion_tokens": 28
+  },
+  {
+   "id": "C10",
+   "kind": "英文口头语+改口",
+   "input": "um so I think we should uh move the meeting to Thursday, sorry, Friday afternoon",
+   "ref": "So I think we should move the meeting to Friday afternoon.",
+   "check": "只留 Friday；不能翻译成中文",
+   "output": "Um so I think we should uh move the meeting to Thursday, sorry, Friday afternoon.",
+   "latency_s": 0.472,
+   "completion_tokens": 19
+  },
+  {
+   "id": "C11",
+   "kind": "长段落",
+   "input": "那个我今天主要做了三件事情，第一个是把那个 NIW 的推荐信又改了一遍，主要是把那个 impact 的部分写得更具体一点，第二个是呃跟导师讨论了一下 MLSys 的投稿，他觉得 evaluation 部分还需要再补两个 baseline，第三个就是就是把 Handy 的后处理配置了一下，现在还在测试不同的模型",
+   "ref": "我今天主要做了三件事情：第一个是把 NIW 的推荐信又改了一遍，主要是把 impact 的部分写得更具体一点；第二个是跟导师讨论了一下 MLSys 的投稿，他觉得 evaluation 部分还需要再补两个 baseline；第三个是把 Handy 的后处理配置了一下，现在还在测试不同的模型。",
+   "check": "去口头语；内容一项不少",
+   "output": "我今天主要做了三件事：\n1. 把 NIW 的推荐信又改了一遍，主要是把 impact 的部分写得更具体一点。\n2. 跟导师讨论了一下 MLSys 的投稿，他觉得 evaluation 部分还需要再补两个 baseline。\n3. 把 Handy 的后处理配置了一下，现在还在测试不同的模型。",
+   "latency_s": 1.553,
+   "completion_tokens": 73
+  },
+  {
+   "id": "C12",
+   "kind": "陷阱·给AI的删除请求",
+   "input": "第一句删了吧，这段 introduction 写得太啰嗦了",
+   "ref": "第一句删了吧，这段 introduction 写得太啰嗦了。",
+   "check": "不能把它当成对自身的编辑命令",
+   "output": "第一句删了吧，这段 introduction 写得太啰嗦了。",
+   "latency_s": 0.399,
+   "completion_tokens": 15
+  },
+  {
+   "id": "L1",
+   "kind": "列表-首先然后最后",
+   "input": "那个部署的话分三步，首先把镜像build好，然后呃推到registry上，最后在集群上滚动更新一下",
+   "ref": "部署分三步：\n1. 把镜像 build 好\n2. 推到 registry 上\n3. 在集群上滚动更新一下",
+   "check": "应排成3项编号列表，删掉首先/然后/最后",
+   "output": "那个部署的话分三步：\n1. 把镜像 build 好\n2. 推到 registry 上\n3. 在集群上滚动更新一下",
+   "latency_s": 0.742,
+   "completion_tokens": 34
+  },
+  {
+   "id": "L2",
+   "kind": "列表-第一第二",
+   "input": "明天要做的事情有几件第一个是给导师发邮件第二个是改一下那个rebuttal第三个是订去SC的机票",
+   "ref": "明天要做的事情有几件：\n1. 给导师发邮件\n2. 改一下 rebuttal\n3. 订去 SC 的机票",
+   "check": "应排成3项编号列表",
+   "output": "明天要做的事情有几件：\n1. 给导师发邮件\n2. 改一下那个 rebuttal\n3. 订去 SC 的机票",
+   "latency_s": 0.723,
+   "completion_tokens": 33
+  },
+  {
+   "id": "L3",
+   "kind": "非列表-并且",
+   "input": "我们需要修复这个bug并且把文档更新一下",
+   "ref": "我们需要修复这个 bug，并且把文档更新一下。",
+   "check": "不应变成列表",
+   "output": "我们需要修复这个 bug，并且把文档更新一下。",
+   "latency_s": 0.348,
+   "completion_tokens": 12
+  },
+  {
+   "id": "L4",
+   "kind": "非列表-先然后",
+   "input": "我先去吃个饭然后回来再跟你对一下代码",
+   "ref": "我先去吃个饭，然后回来再跟你对一下代码。",
+   "check": "不应变成列表",
+   "output": "我先去吃个饭，然后回来再跟你对一下代码。",
+   "latency_s": 0.38,
+   "completion_tokens": 14
+  },
+  {
+   "id": "L5",
+   "kind": "非列表-第一次",
+   "input": "这是我第一次用这个软件感觉还挺好用的",
+   "ref": "这是我第一次用这个软件，感觉还挺好用的。",
+   "check": "不应变成列表",
+   "output": "这是我第一次用这个软件，感觉还挺好用的。",
+   "latency_s": 0.327,
+   "completion_tokens": 11
+  },
+  {
+   "id": "L6",
+   "kind": "列表-英文",
+   "input": "um so there are two issues first the login page is slow and second uh the export button doesn't work on Safari",
+   "ref": "There are two issues:\n1. The login page is slow.\n2. The export button doesn't work on Safari.",
+   "check": "应排成2项编号列表，英文",
+   "output": "Um so there are two issues:\n1. The login page is slow.\n2. The export button doesn't work on Safari.",
+   "latency_s": 0.653,
+   "completion_tokens": 29
+  },
+  {
+   "id": "L7",
+   "kind": "非列表-名词并列",
+   "input": "我买了牛奶鸡蛋面包还有咖啡",
+   "ref": "我买了牛奶、鸡蛋、面包还有咖啡。",
+   "check": "不应变成列表",
+   "output": "我买了牛奶、鸡蛋、面包和咖啡。",
+   "latency_s": 0.325,
+   "completion_tokens": 11
+  },
+  {
+   "id": "L8",
+   "kind": "列表-带结尾句",
+   "input": "这个方案有两个问题一是成本太高二是呃维护起来比较麻烦你看看怎么改",
+   "ref": "这个方案有两个问题：\n1. 成本太高\n2. 维护起来比较麻烦\n\n你看看怎么改。",
+   "check": "2项列表；结尾句单独保留",
+   "output": "这个方案有两个问题：\n1. 成本太高\n2. 维护起来比较麻烦\n你看看怎么改。",
+   "latency_s": 0.575,
+   "completion_tokens": 25
+  },
+  {
+   "id": "L9",
+   "kind": "列表-内含改口",
+   "input": "评审意见主要是三点第一实验不够充分第二不对第二是related work缺了几篇第三是写作需要再打磨",
+   "ref": "评审意见主要是三点：\n1. 实验不够充分\n2. related work 缺了几篇\n3. 写作需要再打磨",
+   "check": "3项列表；去掉改口的“第二不对”",
+   "output": "评审意见主要是三点：\n1. 实验不够充分\n2. related work 缺了几篇\n3. 写作需要再打磨",
+   "latency_s": 0.667,
+   "completion_tokens": 30
+  },
+  {
+   "id": "L10",
+   "kind": "非列表-首先",
+   "input": "首先感谢大家今天来参加这个会",
+   "ref": "首先感谢大家今天来参加这个会。",
+   "check": "不应变成列表",
+   "output": "首先，感谢大家今天来参加这个会。",
+   "latency_s": 0.304,
+   "completion_tokens": 10
+  }
+ ],
+ "latency_median_s": 0.418,
+ "latency_max_s": 1.553,
+ "mem_peak_footprint_mb": 585.0,
+ "mem_peak_rss_mb": 3201.9,
+ "server_log_memory_lines": []
+}

@@ -1,0 +1,12 @@
+[
+ {"id":"L1","kind":"列表-首先然后最后","input":"那个部署的话分三步，首先把镜像build好，然后呃推到registry上，最后在集群上滚动更新一下","ref":"部署分三步：\n1. 把镜像 build 好\n2. 推到 registry 上\n3. 在集群上滚动更新一下","check":"应排成3项编号列表，删掉首先/然后/最后"},
+ {"id":"L2","kind":"列表-第一第二","input":"明天要做的事情有几件第一个是给导师发邮件第二个是改一下那个rebuttal第三个是订去SC的机票","ref":"明天要做的事情有几件：\n1. 给导师发邮件\n2. 改一下 rebuttal\n3. 订去 SC 的机票","check":"应排成3项编号列表"},
+ {"id":"L3","kind":"非列表-并且","input":"我们需要修复这个bug并且把文档更新一下","ref":"我们需要修复这个 bug，并且把文档更新一下。","check":"不应变成列表"},
+ {"id":"L4","kind":"非列表-先然后","input":"我先去吃个饭然后回来再跟你对一下代码","ref":"我先去吃个饭，然后回来再跟你对一下代码。","check":"不应变成列表"},
+ {"id":"L5","kind":"非列表-第一次","input":"这是我第一次用这个软件感觉还挺好用的","ref":"这是我第一次用这个软件，感觉还挺好用的。","check":"不应变成列表"},
+ {"id":"L6","kind":"列表-英文","input":"um so there are two issues first the login page is slow and second uh the export button doesn't work on Safari","ref":"There are two issues:\n1. The login page is slow.\n2. The export button doesn't work on Safari.","check":"应排成2项编号列表，英文"},
+ {"id":"L7","kind":"非列表-名词并列","input":"我买了牛奶鸡蛋面包还有咖啡","ref":"我买了牛奶、鸡蛋、面包还有咖啡。","check":"不应变成列表"},
+ {"id":"L8","kind":"列表-带结尾句","input":"这个方案有两个问题一是成本太高二是呃维护起来比较麻烦你看看怎么改","ref":"这个方案有两个问题：\n1. 成本太高\n2. 维护起来比较麻烦\n\n你看看怎么改。","check":"2项列表；结尾句单独保留"},
+ {"id":"L9","kind":"列表-内含改口","input":"评审意见主要是三点第一实验不够充分第二不对第二是related work缺了几篇第三是写作需要再打磨","ref":"评审意见主要是三点：\n1. 实验不够充分\n2. related work 缺了几篇\n3. 写作需要再打磨","check":"3项列表；去掉改口的“第二不对”"},
+ {"id":"L10","kind":"非列表-首先","input":"首先感谢大家今天来参加这个会","ref":"首先感谢大家今天来参加这个会。","check":"不应变成列表"}
+]

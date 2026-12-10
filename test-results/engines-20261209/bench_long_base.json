@@ -1,0 +1,63 @@
+{
+ "name": "long_base",
+ "kind": "llama",
+ "model": "qwen3.5-4b",
+ "prompt": "handy-prompt.txt",
+ "speech_s": 3.0,
+ "rss_loaded_mb": 3062,
+ "rows": [
+  {
+   "id": "LONG1",
+   "output": "我想跟你同步一下这周的进展，就是我们之前说的那个推理服务的优化，现在基本上做完了。主要是把 batch 调度改了一下，以前是固定的 batch size，现在改成根据请求的长度动态调整。测下来的话，p99 的延迟从大概 300 毫秒降到了一百八十毫秒左右，吞吐也提升了差不多 20%，不过还有一个问题就是，在高并发的时候显存会有点紧张，偶尔会出现 OOM。所以我想下周再看一下 KV cache 的管理，看看能不能把那个 paged attention 用起来。你觉得这个方向可以吗？如果可以的话，我周三之前给你一个初步的方案。",
+   "latency_s": 2.773,
+   "completion_tokens": 131,
+   "thinking": false
+  },
+  {
+   "id": "LONG2",
+   "output": "So I wanted to give you a quick update on the paper: we finished all the main experiments last week, and the results look pretty good. The speedup is about 1.8x on average compared to the baseline. However, the reviewers might ask about the overhead, so I think we should add a small ablation study, maybe two or three configurations. Also, we need to update the related work section because there are a couple of new papers from this year that are very relevant. Let me know if you have time to meet on Thursday; sorry, Friday afternoon to go over the draft.",
+   "latency_s": 2.608,
+   "completion_tokens": 123,
+   "thinking": false
+  },
+  {
+   "id": "LONG3",
+   "output": "我今天下午跟导师开了个会，主要聊了一下论文的事情。他觉得 introduction 写得还是有点散，motivation 不够清楚。他建议我先用一个具体的例子引出问题，再讲我们的方法为什么能解决，另外 evaluation 部分要再补一个大规模的实验，大概要用到 64 张卡，我们现在只有 32 张，所以可能要去申请一下 TPU 的额度。总之这周的任务就是先把 introduction 重写一遍，然后把实验的配置准备好。",
+   "latency_s": 2.253,
+   "completion_tokens": 102,
+   "thinking": false
+  },
+  {
+   "id": "LONG4",
+   "output": "关于房子的事情我跟房东聊过了，他说可以续租，但是房租要涨 5%，就是从 2800 涨到 2940，合同是一年。我觉得涨得不算太多，不过我还想问一下能不能把厨房的水龙头修一下，因为一直在漏水，还有就是那个暖气，冬天的时候不太热。如果他能把这两个问题解决的话我就签了，你觉得呢？",
+   "latency_s": 1.849,
+   "completion_tokens": 82,
+   "thinking": false
+  },
+  {
+   "id": "LONG5",
+   "output": "我想写一个脚本，功能是这样的：每天早上八点自动去检查 GitHub 上那几个 repo 有没有新的 issue，如果有的话就把标题和链接发到我的邮箱里，然后如果 issue 里面提到了 bug 这个词的话就标记成高优先级，另外就是要有一个日志，记录每次运行的时间和结果，你帮我想一下用 Python 怎么写比较好。",
+   "latency_s": 1.665,
+   "completion_tokens": 73,
+   "thinking": false
+  },
+  {
+   "id": "LONG6",
+   "output": "Okay, so the main issue with the current design is that the cache is shared across all the workers, which means that when one worker evicts an entry, the other workers have to reload it, and that causes a lot of unnecessary traffic. So I think we should partition the cache by worker, or maybe by tenant, I'm not sure yet. And we can probably get something like a 30% reduction in memory traffic, but we need to run some experiments first to confirm that.",
+   "latency_s": 2.23,
+   "completion_tokens": 101,
+   "thinking": false
+  }
+ ],
+ "rss_peak_mb": 3112,
+ "warm_short_median_s": null,
+ "warm_all_median_s": 2.253,
+ "long_s": {
+  "LONG1": 2.773,
+  "LONG2": 2.608,
+  "LONG3": 2.253,
+  "LONG4": 1.849,
+  "LONG5": 1.665,
+  "LONG6": 2.23
+ }
+}
