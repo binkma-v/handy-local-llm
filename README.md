@@ -15,7 +15,8 @@
 前提：Apple Silicon Mac；已安装 Handy，并至少打开过一次（完成引导）；已安装 Homebrew。
 
 ```bash
-git clone git@github.com:binkma-v/handy-local-llm.git ~/models/handy-postprocess
+gh repo clone binkma-v/handy-local-llm ~/models/handy-postprocess
+# 没有 gh 时：git clone https://github.com/binkma-v/handy-local-llm.git ~/models/handy-postprocess
 cd ~/models/handy-postprocess
 ./install.sh
 ```
