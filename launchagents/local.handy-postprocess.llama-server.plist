@@ -25,7 +25,9 @@
   </array>
   <key>RunAtLoad</key><true/>
   <key>KeepAlive</key><true/>
-  <key>ProcessType</key><string>Background</string>
+  <!-- Interactive, not Background: the user waits on this server while dictating. Background QoS (PRI 4)
+       made each wake-from-sleep model load ~5x slower (0.8 s -> 4 s cached, 7 s median in real use). -->
+  <key>ProcessType</key><string>Interactive</string>
   <key>StandardOutPath</key><string>__HOME__/Library/Logs/llama-server-handy.log</string>
   <key>StandardErrorPath</key><string>__HOME__/Library/Logs/llama-server-handy.log</string>
 </dict>
